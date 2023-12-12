@@ -1,0 +1,1 @@
+Information on the general directory and file structure of Tales of the Abyss
